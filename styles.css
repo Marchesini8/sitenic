@@ -404,6 +404,7 @@ video {
   border-radius: 999px;
   background: linear-gradient(90deg, #f58370, #f5a55b);
   color: #fff;
+  text-decoration: none;
   font-size: 1.1rem;
   box-shadow: 0 14px 32px rgba(255, 100, 43, 0.22);
   animation: heroPlanPulse 2.4s ease-in-out infinite;
@@ -883,6 +884,7 @@ video {
   border-radius: 9px;
   background: linear-gradient(90deg, #ff5a1f, #ff8b5d);
   color: #fff;
+  text-decoration: none;
   box-shadow: 0 14px 32px rgba(255, 90, 31, 0.25);
   cursor: pointer;
   animation: footerCtaPulse 2.2s ease-in-out infinite;
